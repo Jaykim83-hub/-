@@ -56,15 +56,15 @@ h1{margin:0 0 8px;font-size:24px}.sub,.mini,.note,label{color:var(--muted)}.sub,
 <div class="card"><div class="head"><span class="icon">☀️</span><div class="k">기온</div></div><div class="v" id="airTemp">-</div><div class="mini">°C</div></div>
 <div class="card"><div class="head"><span class="icon">🌧️</span><div class="k">강수 확률</div></div><div class="v" id="precipProb">-</div><div class="mini">%</div></div>
 </div>
+<div class="dial-grid">
+<div class="dial-card"><div class="mini">스웰 방향 다이얼</div><div class="dial-wrap"><div class="dial-n">N</div><div class="dial-arrow" id="swellDialArrow"></div><div class="dial-center"></div></div><div class="mini" id="swellDialText">-</div></div>
+<div class="dial-card"><div class="mini">바람 방향 다이얼</div><div class="dial-wrap"><div class="dial-n">N</div><div class="dial-arrow" id="windDialArrow"></div><div class="dial-center"></div></div><div class="mini" id="windDialText">-</div></div>
+</div>
 <div class="wave-strip">
 <div class="chip">스웰 방향<strong id="swellDirection">-</strong></div>
 <div class="chip">파향 각도<strong id="waveDirectionDeg">-</strong></div>
 <div class="chip">풍향<strong id="windDirectionShort">-</strong></div>
 <div class="chip">조건 메모<strong id="conditionHint">-</strong></div>
-</div>
-<div class="dial-grid">
-<div class="dial-card"><div class="mini">스웰 방향 다이얼</div><div class="dial-wrap"><div class="dial-n">N</div><div class="dial-arrow" id="swellDialArrow"></div><div class="dial-center"></div></div><div class="mini" id="swellDialText">-</div></div>
-<div class="dial-card"><div class="mini">바람 방향 다이얼</div><div class="dial-wrap"><div class="dial-n">N</div><div class="dial-arrow" id="windDialArrow"></div><div class="dial-center"></div></div><div class="mini" id="windDialText">-</div></div>
 </div>
 <div class="level-box"><div class="level-title">레벨별 추천</div><div class="level-list" id="levelRecommendation">데이터를 불러오면 초보/중급/상급 추천이 표시됩니다.</div></div>
 <div class="note" id="currentNote">아직 데이터를 불러오지 않았습니다.</div>
